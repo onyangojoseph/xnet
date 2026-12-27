@@ -1,0 +1,6 @@
+import Link from "next/link";import {signIn} from "@/app/auth/actions";
+export default async function LoginPage({searchParams}:{searchParams:Promise<{error?:string;checkEmail?:string}>}){
+ const {error,checkEmail}=await searchParams;
+ return <main className="auth-shell"><Link className="auth-brand" href="/">xnet</Link><section className="auth-card"><p className="eyebrow">WELCOME BACK</p><h1>Sign in to Xnet</h1><p className="auth-intro">Continue building connections and participating in your communities.</p>{checkEmail&&<p className="form-success" role="status">Check your inbox and confirm your email address before signing in.</p>}{error&&<p className="form-alert" role="alert">{error}</p>}
+ <form action={signIn} className="auth-form"><label htmlFor="email">Email address</label><input id="email" name="email" type="email" autoComplete="email" required/><label htmlFor="password">Password</label><input id="password" name="password" type="password" autoComplete="current-password" required/><div className="form-inline"><span/><Link href="/forgot-password">Forgot password?</Link></div><button className="primary-button" type="submit">Sign in</button></form><p className="auth-switch">New to Xnet? <Link href="/signup">Create an account</Link></p></section></main>;
+}
