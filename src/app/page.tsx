@@ -129,7 +129,7 @@ export default function HomePage() {
 
       <section className="orbit-community-section xnet-orbit-communities" id="communities">
         <div className="orbit-section-heading">
-          <div><div className="orbit-section-tag"><span>04</span> A WORLD OF POSSIBILITIES</div><h2>Whatever moves you,<br /><em>there's room for it.</em></h2></div>
+          <div><div className="orbit-section-tag"><span>04</span> A WORLD OF POSSIBILITIES</div><h2>Whatever moves you,<br /><em>there&apos;s room for it.</em></h2></div>
           <p>Communities can start with almost anything: a craft, a career, a question, a culture or a shared ambition.</p>
         </div>
         <div className="orbit-community-grid">
@@ -151,7 +151,7 @@ export default function HomePage() {
       </section>
 
       <section className="orbit-faq-section xnet-orbit-faq" id="faq">
-        <div className="orbit-faq-heading"><div className="orbit-section-tag"><span>06</span> GOOD TO KNOW</div><h2>A few things<br /><em>you might wonder.</em></h2><p>Still curious? Here's a little more about the way Xnet works.</p></div>
+        <div className="orbit-faq-heading"><div className="orbit-section-tag"><span>06</span> GOOD TO KNOW</div><h2>A few things<br /><em>you might wonder.</em></h2><p>Still curious? Here&apos;s a little more about the way Xnet works.</p></div>
         <div className="orbit-faq-list">
           {faqs.map((faq, index) => (
             <details className="orbit-faq-item" key={faq.question} open={index === 0}>
@@ -164,7 +164,7 @@ export default function HomePage() {
       <section className="orbit-cta-section xnet-orbit-cta">
         <div className="cta-decoration cta-decoration-one">✳</div><div className="cta-decoration cta-decoration-two">✦</div>
         <div className="orbit-section-tag"><span>YOUR NEXT CHAPTER</span></div>
-        <h2>There's a place<br />for <em>what makes you, you.</em></h2>
+        <h2>There&apos;s a place<br />for <em>what makes you, you.</em></h2>
         <p>Bring your curiosity. Find your people. See what grows.</p>
         <Link className="orbit-button orbit-button-light" href="/signup">Join the Xnet community <Arrow /></Link>
       </section>
