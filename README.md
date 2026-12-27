@@ -54,4 +54,4 @@ Direct messaging, live streaming, AI recommendations, jobs, advertising, native 
 
 ## Status
 
-X1 Foundation and X2 Identity implementation are merged to `main`. The X2 identity migration, Supabase project configuration and live email/authentication flows still require environment-level validation. X2.5 Public Experience is being developed on a feature branch. No production deployment is claimed.
+X1 Foundation and the X2 Identity implementation are merged to `main`. The X2 identity migration, Supabase project configuration and live email/authentication flows still require environment-level validation. X2.5 Public Experience is being developed on a feature branch. No production deployment is claimed.
