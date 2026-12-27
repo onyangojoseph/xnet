@@ -1,0 +1,6 @@
+import Link from "next/link";import {requestPasswordReset} from "@/app/auth/actions";
+export default async function ForgotPasswordPage({searchParams}:{searchParams:Promise<{error?:string;sent?:string}>}){
+ const {error,sent}=await searchParams;
+ return <main className="auth-shell"><Link className="auth-brand" href="/">xnet</Link><section className="auth-card"><p className="eyebrow">ACCOUNT RECOVERY</p><h1>Reset your password</h1><p className="auth-intro">Enter your account email and we'll send a reset link.</p>{error&&<p className="form-alert" role="alert">{error}</p>}{sent&&<p className="form-success" role="status">If an account matches that address, a password reset email has been sent.</p>}
+ <form action={requestPasswordReset} className="auth-form"><label htmlFor="email">Email address</label><input id="email" name="email" type="email" autoComplete="email" required/><button className="primary-button" type="submit">Send reset link</button></form><p className="auth-switch"><Link href="/login">Back to sign in</Link></p></section></main>;
+}
