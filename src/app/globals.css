@@ -206,3 +206,16 @@ button, input { font: inherit; }
   .settings-content { padding: 58px 0; }
   .dashboard-content { padding: 68px 0; }
 }
+
+/* Shared authenticated shell retained while the public experience evolves. */
+.page-shell { display: flex; min-height: 100vh; flex-direction: column; padding: 0 max(7.5vw, 24px); }
+.topbar { display: flex; height: 88px; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.wordmark { display: inline-flex; align-items: center; gap: 1px; font-size: 1.55rem; font-weight: 750; letter-spacing: -.08em; }
+.wordmark-mark { color: var(--violet); }
+.footer { display: flex; min-height: 72px; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+.hero-copy { max-width: 590px; margin: 30px 0 0; color: var(--muted); font-size: clamp(1rem, 1.6vw, 1.18rem); line-height: 1.8; }
+@media (max-width: 640px) {
+  .page-shell { padding: 0 6vw; }
+  .topbar { height: 72px; }
+  .footer { align-items: flex-start; flex-direction: column; justify-content: center; padding: 18px 0; }
+}
