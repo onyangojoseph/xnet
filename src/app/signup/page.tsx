@@ -1,0 +1,6 @@
+import Link from "next/link";import {signUp} from "@/app/auth/actions";
+export default async function SignUpPage({searchParams}:{searchParams:Promise<{error?:string}>}){
+ const {error}=await searchParams;
+ return <main className="auth-shell"><Link className="auth-brand" href="/">xnet</Link><section className="auth-card"><p className="eyebrow">GET STARTED</p><h1>Create your account</h1><p className="auth-intro">One account lets you create and take part in communities across Xnet.</p>{error&&<p className="form-alert" role="alert">{error}</p>}
+ <form action={signUp} className="auth-form"><label htmlFor="displayName">Your name</label><input id="displayName" name="displayName" autoComplete="name" minLength={2} maxLength={60} required/><label htmlFor="email">Email address</label><input id="email" name="email" type="email" autoComplete="email" required/><label htmlFor="password">Password</label><input id="password" name="password" type="password" autoComplete="new-password" minLength={10} required/><p className="field-hint">Use at least 10 characters.</p><button className="primary-button" type="submit">Create account</button></form><p className="auth-switch">Already have an account? <Link href="/login">Sign in</Link></p></section><p className="auth-footnote">Community participation is free. Premium experiences are optional.</p></main>;
+}
