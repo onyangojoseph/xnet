@@ -1,0 +1,5 @@
+import Link from "next/link";import {redirect} from "next/navigation";import {signOut} from "@/app/auth/actions";import {createClient} from "@/lib/supabase/server";
+export default async function DashboardPage(){
+ const supabase=await createClient(),{data:{user}}=await supabase.auth.getUser();if(!user)redirect("/login");const name=user.user_metadata?.display_name||user.email?.split("@")[0]||"there";
+ return <main className="page-shell"><nav className="topbar"><Link className="wordmark" href="/"><span className="wordmark-mark">x</span>net</Link><form action={signOut}><button className="text-button" type="submit">Sign out</button></form></nav><section className="dashboard-content"><p className="eyebrow">YOUR XNET ACCOUNT</p><h1>Welcome, <span>{name}</span>.</h1><p className="hero-copy">Your account is ready. Community creation, discovery and participation will arrive in the next milestones.</p><Link className="primary-button button-link dashboard-link" href="/account/settings">Account settings</Link></section><footer className="footer"><span>Xnet</span><span>A Globe Technologies product · Globe Software Division</span></footer></main>;
+}
