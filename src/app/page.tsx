@@ -1,8 +1,10 @@
+import Link from "next/link";
+
 export default function HomePage() {
   return (
     <main className="page-shell">
       <nav className="topbar" aria-label="Main navigation">
-        <a className="wordmark" href="/" aria-label="Xnet home"><span className="wordmark-mark">x</span>net</a>
+        <Link className="wordmark" href="/" aria-label="Xnet home"><span className="wordmark-mark">x</span>net</Link>
         <span className="topbar-note">A place to belong and grow</span>
       </nav>
       <section className="hero" aria-labelledby="hero-title">
