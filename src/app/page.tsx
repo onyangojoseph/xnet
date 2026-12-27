@@ -5,7 +5,7 @@ export default function HomePage() {
     <main className="page-shell">
       <nav className="topbar" aria-label="Main navigation">
         <Link className="wordmark" href="/" aria-label="Xnet home"><span className="wordmark-mark">x</span>net</Link>
-        <span className="topbar-note">A place to belong and grow</span>
+        <div className="home-actions"><Link className="text-button" href="/login">Sign in</Link><Link className="primary-button home-signup" href="/signup">Create account</Link></div>
       </nav>
       <section className="hero" aria-labelledby="hero-title">
         <p className="eyebrow">COMMUNITIES, WITHOUT BARRIERS</p>
