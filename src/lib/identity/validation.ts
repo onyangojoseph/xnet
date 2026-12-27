@@ -1,6 +1,6 @@
 export function normaliseEmail(value:string){return value.trim().toLowerCase();}
 export function validateCredentials(email:string,password:string):string|null{
- if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(normaliseEmail(email)))return "Enter a valid email address.";
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normaliseEmail(email)))return "Enter a valid email address.";
  if(password.length<10)return "Password must be at least 10 characters.";
  return null;
 }
