@@ -19,7 +19,7 @@ export async function signIn(formData:FormData){
 }
 export async function requestPasswordReset(formData:FormData){
  const email=normaliseEmail(String(formData.get("email")??""));
- if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email))fail("/forgot-password","Enter a valid email address.");
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))fail("/forgot-password","Enter a valid email address.");
  const supabase=await createClient(),{error}=await supabase.auth.resetPasswordForEmail(email,{redirectTo:siteUrl()+"/auth/callback?next=/account/settings&flow=recovery"});
  if(error)fail("/forgot-password","We couldn't send the reset email. Please try again.");redirect("/forgot-password?sent=1");
 }
