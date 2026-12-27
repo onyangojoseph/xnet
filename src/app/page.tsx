@@ -43,7 +43,7 @@ export default function HomePage() {
           <p className="free-note"><span aria-hidden="true">✳</span> Community participation is free. Premium experiences are always optional.</p>
         </div>
 
-        <div className="community-art" aria-label="Illustration of different interests coming together">
+        <div className="community-art" role="img" aria-label="Illustration of different interests coming together">
           <div className="art-orbit orbit-one" />
           <div className="art-orbit orbit-two" />
           <div className="art-spark spark-one">✳</div>
