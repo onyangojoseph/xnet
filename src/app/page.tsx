@@ -63,7 +63,7 @@ export default function HomePage() {
           <div className="orbit-free-caption"><span className="orbit-free-icon">✳</span><span>Free to join. Free to participate.<br /><b>More experiences, always optional.</b></span></div>
         </div>
 
-        <div className="orbit-hero-visual" aria-label="Illustrative preview of different communities on Xnet">
+        <div className="orbit-hero-visual" role="img" aria-label="Illustrative preview of different communities on Xnet">
           <div className="orbit-visual-glow" />
           <div className="orbit-visual-sticker sticker-top">A place to belong <span>✳</span></div>
           <div className="orbit-visual-window">
