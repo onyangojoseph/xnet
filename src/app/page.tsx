@@ -34,7 +34,7 @@ function Arrow() {
 
 export default function HomePage() {
   return (
-    <main className="orbit-site">
+    <main className="orbit-site" id="top">
       <header className="orbit-header">
         <Link className="orbit-brand" href="/" aria-label="Xnet home">
           <span className="orbit-brand-symbol" aria-hidden="true"><i /><i /><i /><i /></span>
@@ -160,7 +160,7 @@ export default function HomePage() {
 
       <footer className="orbit-footer">
         <div className="orbit-footer-main"><Link className="orbit-brand" href="/" aria-label="Xnet home"><span className="orbit-brand-symbol" aria-hidden="true"><i /><i /><i /><i /></span><span>xnet<span className="orbit-brand-dot">.</span></span></Link><p>A world of communities.<br />A little more connected.</p><div className="orbit-footer-links"><a href="#about">About</a><a href="#how-it-works">How it works</a><a href="#faq">FAQs</a><Link href="/login">Sign in</Link><Link href="/signup">Join Xnet</Link></div></div>
-        <div className="orbit-footer-bottom"><span>© {new Date().getFullYear()} Xnet. All rights reserved.</span><span>A Globe Technologies Ltd. product · Globe Software Division</span><a href="#top" onClick={(event) => { event.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}>Back to top ↑</a></div>
+        <div className="orbit-footer-bottom"><span>© {new Date().getFullYear()} Xnet. All rights reserved.</span><span>A Globe Technologies Ltd. product · Globe Software Division</span><a href="#top">Back to top ↑</a></div>
       </footer>
     </main>
   );
