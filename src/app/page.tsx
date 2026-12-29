@@ -47,12 +47,6 @@ export default function HomePage() {
           <span className="orbit-brand-symbol" aria-hidden="true"><i /><i /><i /><i /></span>
           <span>xnet<span className="orbit-brand-dot">.</span></span>
         </Link>
-        <nav className="orbit-nav" aria-label="Main navigation">
-          <a href="#communities">Discover</a>
-          <a href="#features">Features</a>
-          <a href="#journey">Your journey</a>
-          <a href="#faq">FAQs</a>
-        </nav>
         <div className="orbit-header-actions">
           <Link className="orbit-signin" href="/login">Sign in</Link>
           <Link className="orbit-button orbit-button-dark orbit-button-nav" href="/signup">Build your community <Arrow /></Link>
