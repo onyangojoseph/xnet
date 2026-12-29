@@ -55,7 +55,7 @@ export default function HomePage() {
       <section className="orbit-hero xnet-orbit-hero">
         <div className="orbit-hero-copy">
           <div className="orbit-overline"><span /> A NETWORK OF EXPERT COMMUNITIES</div>
-          <h1><em>Your expertise deserves a</em><br />community.</h1>
+          <h1>Your expertise<br /><em>deserves a community.</em></h1>
           <p className="orbit-hero-lede">Build a community around what you know, what you do or what you are passionate about. Meet people who share your interests, share knowledge and grow together.</p>
           <div className="orbit-hero-actions">
             <Link className="orbit-button orbit-button-dark" href="/signup">Create Account <Arrow /></Link>
