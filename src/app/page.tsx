@@ -44,7 +44,7 @@ export default function HomePage() {
     <main className="orbit-site xnet-orbit-site" id="top">
       <header className="orbit-header">
         <Link className="orbit-brand" href="/" aria-label="Xnet home">
-          <span className="orbit-brand-symbol" aria-hidden="true"><i /><i /><i /><i /></span>
+          <img className="orbit-brand-image" src="/logo.png" alt="" />
           <span>xnet<span className="orbit-brand-dot">.</span></span>
         </Link>
         <div className="orbit-header-actions">
@@ -164,7 +164,7 @@ export default function HomePage() {
       </section>
 
       <footer className="orbit-footer xnet-orbit-footer">
-        <div className="orbit-footer-main"><Link className="orbit-brand" href="/" aria-label="Xnet home"><span className="orbit-brand-symbol" aria-hidden="true"><i /><i /><i /><i /></span><span>xnet<span className="orbit-brand-dot">.</span></span></Link><p>A network of expert communities.<br />Built by people like you.</p><div className="orbit-footer-links"><a href="#about">About</a><a href="#features">Features</a><a href="#journey">Your journey</a><a href="#faq">FAQs</a><Link href="/login">Sign in</Link><Link href="/signup">Build your community</Link></div></div>
+        <div className="orbit-footer-main"><Link className="orbit-brand" href="/" aria-label="Xnet home"><img className="orbit-brand-image" src="/logo.png" alt="" /><span>xnet<span className="orbit-brand-dot">.</span></span></Link><p>A network of expert communities.<br />Built by people like you.</p><div className="orbit-footer-links"><a href="#about">About</a><a href="#features">Features</a><a href="#journey">Your journey</a><a href="#faq">FAQs</a><Link href="/login">Sign in</Link><Link href="/signup">Build your community</Link></div></div>
         <div className="orbit-footer-bottom"><span>© {new Date().getFullYear()} Xnet. All rights reserved.</span><span>A Globe Technologies Ltd. product · Globe Software Division</span><a href="#top">Back to top ↑</a></div>
       </footer>
     </main>
