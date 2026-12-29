@@ -63,19 +63,62 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="xnet-hero-art" role="img" aria-label="Abstract illustration of people and ideas connecting across communities">
-          <div className="xnet-art-backdrop" />
-          <div className="xnet-art-loop xnet-art-loop-one" />
-          <div className="xnet-art-loop xnet-art-loop-two" />
-          <div className="xnet-art-loop xnet-art-loop-three" />
-          <div className="xnet-art-core"><span>✳</span><small>EXPERT<br />COMMUNITIES</small></div>
-          <div className="xnet-art-tile xnet-art-tile-one"><span>✳</span><b>Creative community</b><small>Ideas · Making · Design</small></div>
-          <div className="xnet-art-tile xnet-art-tile-two"><span>⌘</span><b>Technology experts</b><small>Technology · Innovation</small></div>
-          <div className="xnet-art-tile xnet-art-tile-three"><span>◒</span><b>Culture &amp; ideas</b><small>People · Perspectives</small></div>
-          <div className="xnet-art-note xnet-art-note-top">A place to belong <i>✦</i></div>
-          <div className="xnet-art-note xnet-art-note-bottom"><i>↗</i> Different expertise.<br />Shared possibility.</div>
-          <span className="xnet-art-spark xnet-art-spark-one">✳</span>
-          <span className="xnet-art-spark xnet-art-spark-two">✦</span>
+        <div className="xnet-hero-art" role="img" aria-label="Illustrative world map showing independent expert communities connected through the Xnet platform">
+          <div className="xnet-world-map-stage">
+            <div className="xnet-map-glow" />
+            <div className="xnet-map-topline"><span className="xnet-map-live-dot" /> ONE GLOBAL NETWORK</div>
+            <svg className="xnet-world-map" viewBox="0 0 760 520" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="continentFill" x1="100" y1="70" x2="650" y2="440" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#E7E2FF" />
+                  <stop offset=".52" stopColor="#D8EDE8" />
+                  <stop offset="1" stopColor="#FCE5DE" />
+                </linearGradient>
+                <linearGradient id="mapLine" x1="110" y1="100" x2="660" y2="430" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#8A7AF0" />
+                  <stop offset="1" stopColor="#67B9A1" />
+                </linearGradient>
+              </defs>
+              <g className="xnet-map-graticule">
+                <path d="M75 170H685M55 260H705M75 350H685M170 70V445M285 45V465M400 35V475M515 45V465M630 70V445" />
+                <ellipse cx="380" cy="260" rx="305" ry="190" />
+                <ellipse cx="380" cy="260" rx="205" ry="190" />
+                <path d="M78 260H682M380 66V454" />
+              </g>
+              <g className="xnet-map-land" fill="url(#continentFill)">
+                <path d="M91 139 119 111 157 100 184 112 211 105 236 119 252 143 241 163 222 169 214 190 193 202 181 229 161 239 145 225 126 225 111 207 96 183 78 169Z" />
+                <path d="m218 244 25 8 23 25 8 35-12 31-8 39-18 43-16 28-13-22-5-38-15-34 4-38-9-29 11-26Z" />
+                <path d="m327 122 24-22 39-9 27 12 31-5 27 13 18-2 24 18 33-4 36 17 26 24-10 18-35-2-19 16-31-6-17 15-24-2-16 22-24-8-13-21-26-2-20-17-24 3-15-20-25 2-18-20Z" />
+                <path d="m365 216 31-12 37 9 25 26 9 36-14 38-20 23-14 41-24 37-18-21-6-39-19-28-7-36-17-29 6-29Z" />
+                <path d="m518 298 27-19 37 4 29 17 15 27-12 22-31 5-20 19-28-8-18-24-15-22Z" />
+                <path d="m594 370 26-11 31 8 12 17-17 17-30-3-20-11Z" />
+                <path d="m282 86 18-13 22 7-2 18-23 8Z" />
+              </g>
+              <g className="xnet-map-coast" fill="none">
+                <path d="M91 139 119 111 157 100 184 112 211 105 236 119 252 143 241 163 222 169 214 190 193 202 181 229 161 239 145 225 126 225 111 207 96 183 78 169Z" />
+                <path d="m218 244 25 8 23 25 8 35-12 31-8 39-18 43-16 28-13-22-5-38-15-34 4-38-9-29 11-26Z" />
+                <path d="m327 122 24-22 39-9 27 12 31-5 27 13 18-2 24 18 33-4 36 17 26 24-10 18-35-2-19 16-31-6-17 15-24-2-16 22-24-8-13-21-26-2-20-17-24 3-15-20-25 2-18-20Z" />
+                <path d="m365 216 31-12 37 9 25 26 9 36-14 38-20 23-14 41-24 37-18-21-6-39-19-28-7-36-17-29 6-29Z" />
+              </g>
+              <g className="xnet-map-connections">
+                <path d="M164 177Q265 83 386 167T592 175" />
+                <path d="M164 177Q265 330 390 285T574 325" />
+                <path d="M386 167Q415 215 390 285" />
+                <path d="M164 177Q260 210 390 285" />
+                <path d="M386 167Q490 130 592 175" />
+              </g>
+              <g className="xnet-map-points">
+                <circle cx="164" cy="177" r="8" /><circle cx="386" cy="167" r="8" /><circle cx="592" cy="175" r="8" /><circle cx="390" cy="285" r="8" /><circle cx="574" cy="325" r="8" />
+              </g>
+            </svg>
+            <div className="xnet-map-hub"><span className="xnet-map-hub-mark">x</span><b>Xnet</b><small>THE COMMUNITY NETWORK</small></div>
+            <div className="xnet-map-community xnet-map-community-creative"><span className="xnet-map-community-icon">✳</span><span><b>Creative Practice</b><small>ART · DESIGN · MAKING</small></span></div>
+            <div className="xnet-map-community xnet-map-community-tech"><span className="xnet-map-community-icon">⌘</span><span><b>Future, Together</b><small>TECH · INNOVATION</small></span></div>
+            <div className="xnet-map-community xnet-map-community-earth"><span className="xnet-map-community-icon">◒</span><span><b>Climate &amp; Nature</b><small>SCIENCE · PLANET</small></span></div>
+            <div className="xnet-map-community xnet-map-community-learn"><span className="xnet-map-community-icon">✦</span><span><b>Learning Circle</b><small>IDEAS · EDUCATION</small></span></div>
+            <div className="xnet-map-caption">Different interests. Independent communities. One network.</div>
+            <span className="xnet-map-spark xnet-map-spark-one">✳</span><span className="xnet-map-spark xnet-map-spark-two">✦</span>
+          </div>
         </div>
       </section>
 
