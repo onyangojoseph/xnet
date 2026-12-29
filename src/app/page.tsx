@@ -55,13 +55,12 @@ export default function HomePage() {
       <section className="orbit-hero xnet-orbit-hero">
         <div className="orbit-hero-copy">
           <div className="orbit-overline"><span /> A NETWORK OF EXPERT COMMUNITIES</div>
-          <h1>Your expertise.<br /><em>Your community.</em></h1>
-          <p className="orbit-hero-lede">Build a community around what you know, what you do or what you are passionate about. Discover people who share your interests, exchange knowledge and grow together.</p>
+          <h1><em>Your expertise deserves a</em><br />community.</h1>
+          <p className="orbit-hero-lede">Build a community around what you know, what you do or what you are passionate about. Meet people who share your interests, share knowledge and grow together.</p>
           <div className="orbit-hero-actions">
-            <Link className="orbit-button orbit-button-dark" href="/signup">Build your Xnet community <Arrow /></Link>
-            <a className="orbit-text-link" href="#about">Discover Xnet <span aria-hidden="true">↓</span></a>
+            <Link className="orbit-button orbit-button-dark" href="/signup">Create Account <Arrow /></Link>
+            <Link className="orbit-text-link" href="/login">Sign in <span aria-hidden="true">↗</span></Link>
           </div>
-          <div className="orbit-free-caption"><span className="orbit-free-icon">✳</span><span>Free to join. Free to participate.<br /><b>Premium experiences are always optional.</b></span></div>
         </div>
 
         <div className="xnet-hero-art" role="img" aria-label="Abstract illustration of people and ideas connecting across communities">
