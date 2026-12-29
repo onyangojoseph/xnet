@@ -55,7 +55,7 @@ export default function HomePage() {
         </nav>
         <div className="orbit-header-actions">
           <Link className="orbit-signin" href="/login">Sign in</Link>
-          <Link className="orbit-button orbit-button-dark orbit-button-nav" href="/signup">Join Xnet <Arrow /></Link>
+          <Link className="orbit-button orbit-button-dark orbit-button-nav" href="/signup">Build your community <Arrow /></Link>
         </div>
       </header>
 
@@ -81,7 +81,7 @@ export default function HomePage() {
           <div className="xnet-art-tile xnet-art-tile-two"><span>⌘</span><b>Technology experts</b><small>Technology · Innovation</small></div>
           <div className="xnet-art-tile xnet-art-tile-three"><span>◒</span><b>Culture &amp; ideas</b><small>People · Perspectives</small></div>
           <div className="xnet-art-note xnet-art-note-top">A place to belong <i>✦</i></div>
-          <div className="xnet-art-note xnet-art-note-bottom"><i>↗</i> Different interests.<br />Shared possibility.</div>
+          <div className="xnet-art-note xnet-art-note-bottom"><i>↗</i> Different expertise.<br />Shared possibility.</div>
           <span className="xnet-art-spark xnet-art-spark-one">✳</span>
           <span className="xnet-art-spark xnet-art-spark-two">✦</span>
         </div>
@@ -170,7 +170,7 @@ export default function HomePage() {
       </section>
 
       <footer className="orbit-footer xnet-orbit-footer">
-        <div className="orbit-footer-main"><Link className="orbit-brand" href="/" aria-label="Xnet home"><span className="orbit-brand-symbol" aria-hidden="true"><i /><i /><i /><i /></span><span>xnet<span className="orbit-brand-dot">.</span></span></Link><p>A network of expert communities.<br />Built by people like you.</p><div className="orbit-footer-links"><a href="#about">About</a><a href="#features">Features</a><a href="#journey">Your journey</a><a href="#faq">FAQs</a><Link href="/login">Sign in</Link><Link href="/signup">Join Xnet</Link></div></div>
+        <div className="orbit-footer-main"><Link className="orbit-brand" href="/" aria-label="Xnet home"><span className="orbit-brand-symbol" aria-hidden="true"><i /><i /><i /><i /></span><span>xnet<span className="orbit-brand-dot">.</span></span></Link><p>A network of expert communities.<br />Built by people like you.</p><div className="orbit-footer-links"><a href="#about">About</a><a href="#features">Features</a><a href="#journey">Your journey</a><a href="#faq">FAQs</a><Link href="/login">Sign in</Link><Link href="/signup">Build your community</Link></div></div>
         <div className="orbit-footer-bottom"><span>© {new Date().getFullYear()} Xnet. All rights reserved.</span><span>A Globe Technologies Ltd. product · Globe Software Division</span><a href="#top">Back to top ↑</a></div>
       </footer>
     </main>
