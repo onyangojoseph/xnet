@@ -552,3 +552,73 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
 @media(prefers-reduced-motion:reduce) {
   .xnet-site *,.xnet-site *::before,.xnet-site *::after { transition:none!important; animation:none!important; scroll-behavior:auto!important; }
 }
+
+
+/* World map hero — Xnet as the network, communities as independent spaces */
+.xnet-world-map-stage {
+  position:relative; width:100%; aspect-ratio:1.12; overflow:hidden; isolation:isolate;
+  border:1px solid rgba(255,255,255,.92); border-radius:28px;
+  background:linear-gradient(145deg,#f1efff 0%,#f8f8fc 47%,#edf6f2 100%);
+  box-shadow:inset 0 1px 0 #fff,0 28px 75px rgba(36,34,76,.09);
+}
+.xnet-map-glow { position:absolute; inset:13% 12%; z-index:-1; border-radius:50%; background:radial-gradient(ellipse,rgba(207,199,255,.55),rgba(222,241,234,.22) 54%,transparent 72%); filter:blur(18px); }
+.xnet-map-topline { position:absolute; top:25px; left:27px; z-index:4; display:flex; align-items:center; gap:9px; color:#77758f; font-size:.57rem; font-weight:800; letter-spacing:.16em; }
+.xnet-map-live-dot { width:7px; height:7px; border-radius:50%; background:#72b99d; box-shadow:0 0 0 4px rgba(114,185,157,.15); }
+.xnet-world-map { position:absolute; inset:4% 2% 5%; width:96%; height:91%; overflow:visible; }
+.xnet-map-graticule { stroke:#aaa4d0; stroke-width:1; opacity:.13; fill:none; }
+.xnet-map-land { stroke:#fff; stroke-width:3; stroke-linejoin:round; filter:drop-shadow(0 8px 12px rgba(70,67,120,.08)); }
+.xnet-map-coast { stroke:#a49bd7; stroke-width:1.3; stroke-linejoin:round; opacity:.5; }
+.xnet-map-connections { stroke:url(#mapLine); stroke-width:2; stroke-linecap:round; stroke-dasharray:4 8; opacity:.78; }
+.xnet-map-points circle { fill:#fff; stroke:#7968e8; stroke-width:3; filter:drop-shadow(0 2px 5px rgba(75,62,180,.25)); }
+.xnet-map-hub { position:absolute; top:51%; left:51%; z-index:3; width:112px; height:112px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; border:6px solid rgba(255,255,255,.9); border-radius:50%; background:linear-gradient(145deg,#292744,#17172b); color:#fff; box-shadow:0 16px 38px rgba(23,23,43,.22); transform:translate(-50%,-50%); }
+.xnet-map-hub-mark { color:#d7f36a; font-size:2.1rem; font-weight:850; line-height:.8; letter-spacing:-.12em; }
+.xnet-map-hub b { font-size:.86rem; letter-spacing:-.04em; }
+.xnet-map-hub small { color:#c9c7dd; font-size:.36rem; font-weight:750; letter-spacing:.1em; }
+.xnet-map-community { position:absolute; z-index:4; display:flex; align-items:center; gap:9px; min-width:165px; padding:10px 12px; border:1px solid rgba(255,255,255,.96); border-radius:12px; background:rgba(255,255,255,.94); box-shadow:0 12px 28px rgba(31,29,67,.1); backdrop-filter:blur(12px); }
+.xnet-map-community-icon { width:31px; height:31px; display:grid; place-items:center; flex:0 0 auto; border-radius:9px; background:#f0edff; color:#6957e8; font-size:1rem; }
+.xnet-map-community b,.xnet-map-community small { display:block; white-space:nowrap; }
+.xnet-map-community b { color:#24233d; font-size:.65rem; letter-spacing:-.025em; }
+.xnet-map-community small { margin-top:4px; color:#858397; font-size:.43rem; font-weight:750; letter-spacing:.07em; }
+.xnet-map-community-tech .xnet-map-community-icon { background:#eaf7f2; color:#37836e; }
+.xnet-map-community-earth .xnet-map-community-icon { background:#fff0ec; color:#cf7568; }
+.xnet-map-community-learn .xnet-map-community-icon { background:#f5f7e6; color:#829044; }
+.xnet-map-community-creative { top:22%; left:3%; transform:rotate(-3deg); }
+.xnet-map-community-tech { top:23%; right:2%; transform:rotate(2deg); }
+.xnet-map-community-earth { bottom:23%; left:2%; transform:rotate(2deg); }
+.xnet-map-community-learn { right:3%; bottom:19%; transform:rotate(-3deg); }
+.xnet-map-caption { position:absolute; right:20px; bottom:18px; left:20px; color:#88869b; font-size:.57rem; font-weight:650; letter-spacing:.015em; text-align:center; }
+.xnet-map-spark { position:absolute; z-index:2; color:#8a7af0; }
+.xnet-map-spark-one { top:16%; right:25%; font-size:1.25rem; }
+.xnet-map-spark-two { bottom:29%; left:25%; color:#e68c7e; font-size:1.1rem; }
+@media(max-width:1050px) {
+  .xnet-world-map-stage { border-radius:23px; }
+  .xnet-map-community { min-width:150px; padding:9px 10px; }
+  .xnet-map-community b { font-size:.6rem; }
+  .xnet-map-community small { font-size:.39rem; }
+}
+@media(max-width:720px) {
+  .xnet-world-map-stage { aspect-ratio:.98; border-radius:20px; }
+  .xnet-map-topline { top:16px; left:17px; font-size:.48rem; }
+  .xnet-world-map { inset:10% 0 8%; width:100%; height:82%; }
+  .xnet-map-hub { top:51%; left:50%; width:84px; height:84px; border-width:5px; }
+  .xnet-map-hub-mark { font-size:1.65rem; }
+  .xnet-map-hub b { font-size:.7rem; }
+  .xnet-map-hub small { font-size:.29rem; }
+  .xnet-map-community { min-width:0; gap:6px; padding:7px 8px; border-radius:9px; }
+  .xnet-map-community-icon { width:25px; height:25px; border-radius:7px; font-size:.8rem; }
+  .xnet-map-community b { font-size:.49rem; }
+  .xnet-map-community small { margin-top:3px; font-size:.31rem; letter-spacing:.035em; }
+  .xnet-map-community-creative { top:22%; left:1%; }
+  .xnet-map-community-tech { top:22%; right:1%; }
+  .xnet-map-community-earth { bottom:22%; left:1%; }
+  .xnet-map-community-learn { right:1%; bottom:22%; }
+  .xnet-map-caption { bottom:12px; font-size:.47rem; }
+  .xnet-map-spark-one { top:16%; right:23%; }
+  .xnet-map-spark-two { bottom:29%; left:22%; }
+}
+@media(max-width:390px) {
+  .xnet-map-community { gap:5px; padding:6px; }
+  .xnet-map-community-icon { width:22px; height:22px; }
+  .xnet-map-community b { font-size:.45rem; }
+  .xnet-map-community small { font-size:.28rem; }
+}
