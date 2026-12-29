@@ -41,7 +41,7 @@ function Arrow() {
 
 export default function HomePage() {
   return (
-    <main className="xnet-site xnet-xnet-site" id="top">
+    <main className="xnet-site" id="top">
       <header className="xnet-header">
         <Link className="xnet-brand" href="/" aria-label="Xnet home">
           <img className="xnet-brand-image" src="/logo.png" alt="Xnet" />
@@ -52,7 +52,7 @@ export default function HomePage() {
         </div>
       </header>
 
-      <section className="xnet-hero xnet-xnet-hero">
+      <section className="xnet-hero">
         <div className="xnet-hero-copy">
           <div className="xnet-overline"><span /> A NETWORK OF EXPERT COMMUNITIES</div>
           <h1>Your expertise<br /><em>deserves a community.</em></h1>
@@ -65,9 +65,9 @@ export default function HomePage() {
 
         <div className="xnet-hero-art" role="img" aria-label="Abstract illustration of people and ideas connecting across communities">
           <div className="xnet-art-backdrop" />
-          <div className="xnet-art-xnet xnet-art-xnet-one" />
-          <div className="xnet-art-xnet xnet-art-xnet-two" />
-          <div className="xnet-art-xnet xnet-art-xnet-three" />
+          <div className="xnet-art-loop xnet-art-loop-one" />
+          <div className="xnet-art-loop xnet-art-loop-two" />
+          <div className="xnet-art-loop xnet-art-loop-three" />
           <div className="xnet-art-core"><span>✳</span><small>EXPERT<br />COMMUNITIES</small></div>
           <div className="xnet-art-tile xnet-art-tile-one"><span>✳</span><b>Creative community</b><small>Ideas · Making · Design</small></div>
           <div className="xnet-art-tile xnet-art-tile-two"><span>⌘</span><b>Technology experts</b><small>Technology · Innovation</small></div>
@@ -88,7 +88,7 @@ export default function HomePage() {
         ))}
       </section>
 
-      <section className="xnet-intro xnet-xnet-intro" id="about">
+      <section className="xnet-intro" id="about">
         <div className="xnet-section-tag"><span>01</span> THE IDEA</div>
         <div className="xnet-intro-main">
           <h2>One network.<br /><em>Many communities.</em></h2>
@@ -96,7 +96,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="xnet-feature-section xnet-xnet-features" id="features">
+      <section className="xnet-feature-section" id="features">
         <div className="xnet-feature-heading"><div className="xnet-section-tag"><span>02</span> DISCOVER · BUILD · GROW</div><h2>Bring your expertise.<br /><em>Build something together.</em></h2><p>Discover communities, build your own and grow through shared knowledge and meaningful connections.</p></div>
         <div className="xnet-feature-grid">
           {features.map((feature) => (
@@ -108,7 +108,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="xnet-journey-section xnet-xnet-journey" id="journey">
+      <section className="xnet-journey-section" id="journey">
         <div className="xnet-journey-top"><div><div className="xnet-section-tag"><span>03</span> YOUR JOURNEY</div><h2>From what you know<br />to <em>what you can build.</em></h2></div><p>Discover communities that interest you. Build one around your own expertise. Then connect, contribute and grow together.</p></div>
         <div className="xnet-journey-list">
           {journey.map((step, index) => (
@@ -119,7 +119,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="xnet-community-section xnet-xnet-communities" id="communities">
+      <section className="xnet-community-section" id="communities">
         <div className="xnet-section-heading">
           <div><div className="xnet-section-tag"><span>04</span> COMMUNITIES START WITH YOU</div><h2>What you know,<br /><em>what you do, what you love.</em></h2></div>
           <p>Every expertise, skill and passion can bring people together. These illustrative concepts show the range of communities people could build on Xnet.</p>
@@ -142,7 +142,7 @@ export default function HomePage() {
         <div className="xnet-open-copy"><div className="xnet-section-tag"><span>05</span> OPEN COMMUNITIES</div><h2>Build openly.<br />Participate freely.<br /><em>Grow together.</em></h2><p>Xnet is built around accessible communities. Ordinary membership and everyday participation are free, while community builders can choose to offer additional premium experiences.</p><div className="xnet-open-points"><span><b>01</b> Free membership</span><span><b>02</b> Open everyday participation</span><span><b>03</b> Optional premium experiences</span></div></div>
       </section>
 
-      <section className="xnet-faq-section xnet-xnet-faq" id="faq">
+      <section className="xnet-faq-section" id="faq">
         <div className="xnet-faq-heading"><div className="xnet-section-tag"><span>06</span> GOOD TO KNOW</div><h2>Getting to know<br /><em>your Xnet.</em></h2><p>Still curious? Here&apos;s a little more about the way Xnet works.</p></div>
         <div className="xnet-faq-list">
           {faqs.map((faq, index) => (
@@ -153,7 +153,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="xnet-cta-section xnet-xnet-cta">
+      <section className="xnet-cta-section">
         <div className="cta-decoration cta-decoration-one">✳</div><div className="cta-decoration cta-decoration-two">✦</div>
         <div className="xnet-section-tag"><span>YOUR NEXT CHAPTER</span></div>
         <h2>What you know<br /><em>can bring people together.</em></h2>
@@ -161,7 +161,7 @@ export default function HomePage() {
         <Link className="xnet-button xnet-button-light" href="/signup">Build your Xnet community <Arrow /></Link>
       </section>
 
-      <footer className="xnet-footer xnet-xnet-footer">
+      <footer className="xnet-footer">
         <div className="xnet-footer-main"><Link className="xnet-brand" href="/" aria-label="Xnet home"><img className="xnet-brand-image" src="/logo.png" alt="Xnet" /></Link><p>A network of expert communities.<br />Built by people like you.</p><div className="xnet-footer-links"><a href="#about">About</a><a href="#features">Features</a><a href="#journey">Your journey</a><a href="#faq">FAQs</a><Link href="/login">Sign in</Link><Link href="/signup">Build your community</Link></div></div>
         <div className="xnet-footer-bottom"><span>© {new Date().getFullYear()} Xnet. All rights reserved.</span><span>A Globe Technologies Ltd. product · Globe Software Division</span><a href="#top">Back to top ↑</a></div>
       </footer>
