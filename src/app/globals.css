@@ -226,6 +226,8 @@ button, input { font: inherit; }
 .orbit-header { width:min(1380px,calc(100% - 112px)); height:88px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #e9e7e4; }
 .orbit-brand { display:inline-flex; align-items:center; gap:10px; color:var(--orbit-ink); font-size:1.65rem; font-weight:850; letter-spacing:-.09em; }
 .orbit-brand-dot { color:var(--orbit-violet); }
+.orbit-brand-image { display:block; width:112px; height:auto; object-fit:contain; }
+
 .orbit-brand-symbol { width:28px; height:28px; position:relative; display:inline-block; transform:rotate(-12deg); }
 .orbit-brand-symbol i { position:absolute; width:10px; height:10px; border-radius:4px; background:#6957e8; }
 .orbit-brand-symbol i:nth-child(1){top:1px;left:1px}.orbit-brand-symbol i:nth-child(2){top:1px;right:1px;background:#ff8878}.orbit-brand-symbol i:nth-child(3){bottom:1px;left:1px;background:#d7f36a}.orbit-brand-symbol i:nth-child(4){right:1px;bottom:1px;background:#17172b}
