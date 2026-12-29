@@ -48,7 +48,7 @@ export default function HomePage() {
         </Link>
         <div className="orbit-header-actions">
           <Link className="orbit-signin" href="/login">Sign in</Link>
-          <Link className="orbit-button orbit-button-dark orbit-button-nav" href="/signup">Build your community <Arrow /></Link>
+          <Link className="orbit-button orbit-button-dark orbit-button-nav" href="/signup">Join Xnet <Arrow /></Link>
         </div>
       </header>
 
