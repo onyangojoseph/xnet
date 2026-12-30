@@ -1,9 +1,9 @@
 import Link from "next/link";
 
 const benefits = [
-  { number: "01", title: "Discover communities", copy: "Explore a network of communities built around expertise, knowledge, skills and interests.", symbol: "✳", tone: "benefit-lilac" },
-  { number: "02", title: "Build your community", copy: "Turn what you know, what you do or what you are passionate about into a place people can share.", symbol: "↗", tone: "benefit-mint" },
-  { number: "03", title: "Grow through connection", copy: "Exchange knowledge, build relationships and help your community move forward.", symbol: "✦", tone: "benefit-peach" },
+  { title: "Discover communities", copy: "Explore a network of communities built around expertise, knowledge, skills and interests.", image: "/benefit-discover.svg", alt: "Connected community nodes around a central network", tone: "benefit-lilac" },
+  { title: "Build your community", copy: "Turn what you know, what you do or what you are passionate about into a place people can share.", image: "/benefit-build.svg", alt: "A community space being created and brought together", tone: "benefit-mint" },
+  { title: "Grow through connection", copy: "Exchange knowledge, build relationships and help your community move forward.", image: "/benefit-grow.svg", alt: "An upward growth chart representing shared progress", tone: "benefit-peach" },
 ];
 
 const features = [
@@ -74,9 +74,9 @@ export default function HomePage() {
 
       <section className="xnet-benefits" aria-label="What you can do on Xnet">
         {benefits.map((item) => (
-          <article className={`xnet-benefit-card ${item.tone}`} key={item.number}>
-            <div className="xnet-benefit-top"><span>{item.number} / 03</span><b>{item.symbol}</b></div>
-            <div><h2>{item.title}</h2><p>{item.copy}</p></div>
+          <article className={`xnet-benefit-card ${item.tone}`} key={item.title}>
+            <img className="xnet-benefit-image" src={item.image} alt={item.alt} />
+            <div className="xnet-benefit-copy"><h2>{item.title}</h2><p>{item.copy}</p></div>
           </article>
         ))}
       </section>
