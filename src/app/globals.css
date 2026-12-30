@@ -800,3 +800,18 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
 @media(prefers-reduced-motion:reduce) {
   .xnet-header,.xnet-header * { transition:none!important; }
 }
+
+
+/* Full-bleed header surface; keep its contents aligned to the page grid */
+.xnet-header {
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding-inline:max(28px, calc((100vw - 1380px) / 2));
+  box-sizing:border-box;
+}
+@media(max-width:720px) {
+  .xnet-header {
+    padding-inline:22px;
+  }
+}
