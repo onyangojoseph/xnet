@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SiteHeader from "@/components/site-header";
 
 const benefits = [
   { title: "Discover communities", copy: "Explore a network of communities built around expertise, knowledge, skills and interests.", image: "/discover.png", alt: "A diverse group exchanging knowledge and ideas", tone: "benefit-lilac" },
@@ -42,15 +43,7 @@ function Arrow() {
 export default function HomePage() {
   return (
     <main className="xnet-site" id="top">
-      <header className="xnet-header">
-        <Link className="xnet-brand" href="/" aria-label="Xnet home">
-          <img className="xnet-brand-image" src="/logo.png" alt="Xnet" />
-        </Link>
-        <div className="xnet-header-actions">
-          <Link className="xnet-signin" href="/login">Sign in</Link>
-          <Link className="xnet-button xnet-button-dark xnet-button-nav" href="/signup">Join Xnet <Arrow /></Link>
-        </div>
-      </header>
+      <SiteHeader />
 
       <section className="xnet-hero">
         <div className="xnet-hero-copy">
