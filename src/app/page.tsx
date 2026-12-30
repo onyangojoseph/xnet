@@ -1,9 +1,9 @@
 import Link from "next/link";
 
 const benefits = [
-  { title: "Discover communities", copy: "Explore a network of communities built around expertise, knowledge, skills and interests.", image: "/benefit-discover.svg", alt: "Connected community nodes around a central network", tone: "benefit-lilac" },
-  { title: "Build your community", copy: "Turn what you know, what you do or what you are passionate about into a place people can relate with.", image: "/benefit-build.svg", alt: "A community space being created and brought together", tone: "benefit-mint" },
-  { title: "Grow through connection", copy: "Exchange knowledge, build relationships and help your community move forward.", image: "/benefit-grow.svg", alt: "An upward growth chart representing shared progress", tone: "benefit-peach" },
+  { title: "Discover communities", copy: "Explore a network of communities built around expertise, knowledge, skills and interests.", image: "/discover.png", alt: "A diverse group exchanging knowledge and ideas", tone: "benefit-lilac" },
+  { title: "Build your community", copy: "Turn what you know, what you do or what you are passionate about into a place people can relate with.", image: "/build.png", alt: "A young community leader presenting to an engaged group", tone: "benefit-mint" },
+  { title: "Grow through connection", copy: "Exchange knowledge, build relationships and help your community move forward.", image: "/grow.png", alt: "Three people building meaningful connections through conversation", tone: "benefit-peach" },
 ];
 
 const features = [
