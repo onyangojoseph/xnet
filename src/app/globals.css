@@ -754,3 +754,16 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
   }
   .xnet-hero-image { border-radius: 18px; }
 }
+
+/* Benefit cards — visual illustrations replace decorative counters and corner icons */
+.xnet-benefits { align-items:stretch; }
+.xnet-benefit-card { display:flex; flex-direction:column; gap:20px; min-height:0; padding:14px 14px 24px; overflow:hidden; }
+.xnet-benefit-image { display:block; width:100%; aspect-ratio:2.05; height:auto; object-fit:cover; border-radius:11px; }
+.xnet-benefit-copy { padding:0 10px; }
+.xnet-benefit-copy h2 { margin:0; }
+.xnet-benefit-copy p { margin:9px 0 0; }
+@media(max-width:720px) {
+  .xnet-benefit-card { gap:15px; padding:12px 12px 20px; }
+  .xnet-benefit-image { aspect-ratio:2.15; }
+  .xnet-benefit-copy { padding:0 6px; }
+}
