@@ -726,3 +726,31 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
   .xnet-hero { width:calc(100% - 32px); }
   .xnet-hero-art { width:calc(100% + 20px); margin-left:-10px; margin-right:-10px; }
 }
+
+
+/* Hero image asset */
+.xnet-hero-art {
+  width: 100%;
+  max-width: 700px;
+  aspect-ratio: auto;
+  justify-self: end;
+  margin: 0;
+  overflow: visible;
+}
+.xnet-hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 24px;
+  filter: drop-shadow(0 28px 48px rgba(38, 34, 78, .10));
+}
+@media (max-width: 900px) {
+  .xnet-hero-art {
+    width: min(100%, 680px);
+    max-width: none;
+    justify-self: center;
+    margin: 8px auto 0;
+  }
+  .xnet-hero-image { border-radius: 18px; }
+}
