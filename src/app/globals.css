@@ -222,7 +222,7 @@ button, input { font: inherit; }
 
 
 /* xnet-inspired Xnet public experience */
-.xnet-site { --xnet-ink:#17172b; --xnet-violet:#6957e8; --xnet-violet-dark:#5140c8; --xnet-paper:#fbfaf8; --xnet-muted:#727184; color:var(--xnet-ink); background:var(--xnet-paper); overflow:hidden; }
+.xnet-site { --xnet-ink:#17172b; --xnet-violet:#6957e8; --xnet-violet-dark:#5140c8; --xnet-paper:#fbfaf8; --xnet-muted:#727184; color:var(--xnet-ink); background:var(--xnet-paper); overflow:clip; }
 .xnet-site a { text-decoration:none; }
 .xnet-header { width:min(1380px,calc(100% - 112px)); height:88px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #e9e7e4; }
 .xnet-brand { display:inline-flex; align-items:center; gap:10px; color:var(--xnet-ink); font-size:1.65rem; font-weight:850; letter-spacing:-.09em; }
@@ -766,4 +766,37 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
   .xnet-benefit-card { gap:15px; padding:12px 12px 20px; }
   .xnet-benefit-image { aspect-ratio:2.15; }
   .xnet-benefit-copy { padding:0 6px; }
+}
+
+
+/* Fixed-to-viewport sticky header with a gentle first-scroll compact state */
+.xnet-header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  height:82px;
+  transition:height .32s cubic-bezier(.2,.75,.25,1), background-color .32s ease, box-shadow .32s ease, border-color .32s ease;
+  will-change:height;
+}
+.xnet-header .xnet-brand-image,
+.xnet-header .xnet-header-actions,
+.xnet-header .xnet-button-nav {
+  transition:height .32s cubic-bezier(.2,.75,.25,1), transform .32s cubic-bezier(.2,.75,.25,1), opacity .24s ease;
+}
+.xnet-header.is-scrolled {
+  height:68px;
+  background:rgba(248,249,252,.96);
+  border-bottom:1px solid rgba(226,228,237,.92);
+  box-shadow:0 10px 28px rgba(27,28,53,.075);
+}
+.xnet-header.is-scrolled .xnet-brand-image { height:29px; }
+.xnet-header.is-scrolled .xnet-button-nav { min-height:39px; }
+@media(max-width:720px) {
+  .xnet-header { height:72px; }
+  .xnet-header.is-scrolled { height:62px; }
+  .xnet-header.is-scrolled .xnet-brand-image { height:27px; }
+  .xnet-header.is-scrolled .xnet-button-nav { min-height:36px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .xnet-header,.xnet-header * { transition:none!important; }
 }
