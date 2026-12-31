@@ -19,7 +19,7 @@ const journey = [
   { number: "02", title: "Build", copy: "Create your own community around what you know, do or love." },
   { number: "03", title: "Participate", copy: "Take part in discussions, exchange ideas and share your experience." },
   { number: "04", title: "Connect", copy: "Meet people who share your interests and learn from different perspectives." },
-  { number: "05", title: "Grow", copy: "Develop your knowledge, relationships and community over time." },
+  { number: "05", title: "Monetize", copy: "Offer optional premium experiences that create additional value for your community." },
 ];
 
 const communityExamples = [
@@ -101,11 +101,11 @@ export default function HomePage() {
       </section>
 
       <section className="xnet-journey-section" id="journey">
-        <div className="xnet-journey-top"><div><div className="xnet-section-tag"><span>03</span> YOUR JOURNEY</div><h2>From what you know<br />to <em>what you can build.</em></h2></div><p>Discover communities that interest you. Build one around your own expertise. Then connect, contribute and grow together.</p></div>
+        <div className="xnet-journey-top"><div><div className="xnet-section-tag"><span>03</span> AT A GLANCE</div><h2>From what you know, do or love <em className="emphasized">to a global community.</em></h2></div><p>Discover communities that matter to you, build one or more around your expertise, and create opportunities to grow and offer more through optional premium experiences.</p></div>
         <div className="xnet-journey-list">
           {journey.map((step, index) => (
             <article className="xnet-journey-step" key={step.number}>
-              <span className="journey-number">{step.number}</span><span className="journey-node">{index === 4 ? "✦" : "↗"}</span><div><h3>{step.title}</h3><p>{step.copy}</p></div><span className="journey-index">{index === 4 ? "GROW TOGETHER" : "THE NEXT STEP"}</span>
+              <span className="journey-number">{step.number}</span><span className="journey-node">{index === 4 ? "✦" : "↗"}</span><div><h3>{step.title}</h3><p>{step.copy}</p></div><span className="journey-index">{index === 4 ? "CREATE MORE VALUE" : "THE NEXT STEP"}</span>
             </article>
           ))}
         </div>
