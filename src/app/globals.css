@@ -815,3 +815,29 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
     padding-inline:22px;
   }
 }
+
+
+/* Discover · Build · Grow feature illustrations */
+.xnet-feature-heading h2 .emphasized { color:var(--xnet-violet); font-style:italic; }
+.xnet-feature-card { display:flex; flex-direction:column; gap:0; }
+.feature-illustration {
+  min-height:126px;
+  display:grid;
+  place-items:center;
+  margin:0 0 23px;
+  overflow:hidden;
+  border-radius:11px;
+  background:linear-gradient(135deg,#f2efff,#faf9ff);
+}
+.feature-illustration svg { display:block; width:min(100%,240px); height:126px; }
+.feature-mint .feature-illustration { background:linear-gradient(135deg,#eaf7f2,#f8fcfa); }
+.feature-peach .feature-illustration { background:linear-gradient(135deg,#fff0ec,#fffaf8); }
+.feature-lime .feature-illustration { background:linear-gradient(135deg,#f5f7e6,#fcfdf6); }
+.feature-card-top { order:0; margin-bottom:13px; }
+.feature-card-bottom { order:1; }
+.feature-card-top span { color:#858697; font-size:.62rem; font-weight:750; letter-spacing:.12em; }
+.feature-card-bottom h3 { margin-top:0; }
+@media(max-width:720px) {
+  .feature-illustration { min-height:112px; margin-bottom:18px; }
+  .feature-illustration svg { height:112px; }
+}
