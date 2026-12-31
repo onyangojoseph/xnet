@@ -8,7 +8,7 @@ const benefits = [
 ];
 
 const features = [
-  { number: "01", title: "Find communities", copy: "Discover communities shaped by expertise, shared interests and different perspectives. Find a place where what matters to you matters to others too.", tone: "feature-lilac" },
+  { number: "01", title: "Find communities", copy: "Discover communities shaped by expertise, shared interests and different perspectives. What matters to you matters to others too.", tone: "feature-lilac" },
   { number: "02", title: "Make your voice count", copy: "Ask questions, exchange ideas and take part in conversations that bring different experiences and perspectives together.", tone: "feature-mint" },
   { number: "03", title: "Share what you know", copy: "Contribute your skills, insights and experience while learning from others. Everyone has something valuable to bring.", tone: "feature-peach" },
   { number: "04", title: "Take your community further", copy: "Create deeper experiences within your community through optional premium offerings. Everyday participation remains free.", tone: "feature-lime" },
