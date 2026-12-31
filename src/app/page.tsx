@@ -75,10 +75,10 @@ export default function HomePage() {
       </section>
 
       <section className="xnet-intro" id="about">
-        <div className="xnet-section-tag"><span>01</span> THE IDEA</div>
+        <div className="xnet-section-tag"><span>01</span> THE XNET PLATFORM</div>
         <div className="xnet-intro-main">
           <h2>One network.<br /><em>Many communities.</em></h2>
-          <div className="xnet-intro-aside"><span className="xnet-aside-mark">✳</span><p>Xnet brings together communities built by people around their expertise, knowledge, skills and interests. Discover a community that matters to you, or create one and bring people together around what you know.</p><a href="#features">Discover what you can build <span>↓</span></a></div>
+          <div className="xnet-intro-aside"><p>Xnet brings together communities built by people around their expertise, knowledge, skills and interests. Discover a community that matters to you, or create one and bring people together around what you know, what you do or what you love.</p><a href="#features">Discover what you can build</a></div>
         </div>
       </section>
 
