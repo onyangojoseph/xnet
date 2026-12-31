@@ -760,7 +760,7 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
 .xnet-benefit-card { display:flex; flex-direction:column; gap:20px; min-height:0; padding:14px 14px 24px; overflow:hidden; }
 .xnet-benefit-image { display:block; width:100%; aspect-ratio:2.05; height:auto; object-fit:cover; border-radius:11px; }
 .xnet-benefit-copy { padding:0 10px; }
-.xnet-benefit-copy h2 { margin:0; font-weight:800; }
+.xnet-benefit-copy h2 { margin:0; font-weight:600; }
 .xnet-benefit-copy p { margin:9px 0 0; }
 @media(max-width:720px) {
   .xnet-benefit-card { gap:15px; padding:12px 12px 20px; }
