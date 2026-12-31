@@ -8,10 +8,10 @@ const benefits = [
 ];
 
 const features = [
-  { number: "01", title: "Communities built on expertise", copy: "Create or join a community around what you know, what you do or what you are passionate about.", tone: "feature-lilac", symbol: "✳" },
-  { number: "02", title: "Conversations that connect", copy: "Bring your questions, perspectives and experience into discussions with people who share your interests.", tone: "feature-mint", symbol: "↗" },
-  { number: "03", title: "Knowledge worth sharing", copy: "Share what you know and learn from the knowledge and experience of others.", tone: "feature-peach", symbol: "⌘" },
-  { number: "04", title: "Room to go deeper", copy: "Communities may offer optional premium experiences, while everyday membership and participation remain free.", tone: "feature-lime", symbol: "✦" },
+  { number: "01", title: "Find communities", copy: "Discover communities shaped by expertise, shared interests and different perspectives. Find a place where what matters to you matters to others too.", tone: "feature-lilac" },
+  { number: "02", title: "Make your voice count", copy: "Ask questions, exchange ideas and take part in conversations that bring different experiences and perspectives together.", tone: "feature-mint" },
+  { number: "03", title: "Share what you know", copy: "Contribute your skills, insights and experience while learning from others. Everyone has something valuable to bring.", tone: "feature-peach" },
+  { number: "04", title: "Take your community further", copy: "Create deeper experiences within your community through optional premium offerings. Everyday participation remains free.", tone: "feature-lime" },
 ];
 
 const journey = [
@@ -83,11 +83,11 @@ export default function HomePage() {
       </section>
 
       <section className="xnet-feature-section" id="features">
-        <div className="xnet-feature-heading"><div className="xnet-section-tag"><span>02</span> DISCOVER · BUILD · GROW</div><h2>Bring your expertise.<br /><em>Build something together.</em></h2><p>Discover communities, build your own and grow through shared knowledge and meaningful connections.</p></div>
+        <div className="xnet-feature-heading"><div className="xnet-section-tag"><span>02</span> DISCOVER · BUILD · GROW</div><h2>Your expertise deserves a community.</h2><p>Xnet is where shared interests become meaningful connections, inspiring people to create communities around the things they know, do and love.</p></div>
         <div className="xnet-feature-grid">
           {features.map((feature) => (
             <article className={`xnet-feature-card ${feature.tone}`} key={feature.number}>
-              <div className="feature-card-top"><span>{feature.number} / 04</span><b>{feature.symbol}</b></div>
+              <div className="feature-card-top"><span>{feature.number} / 04</span></div>
               <div className="feature-card-bottom"><h3>{feature.title}</h3><p>{feature.copy}</p></div>
             </article>
           ))}
