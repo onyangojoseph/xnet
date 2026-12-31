@@ -818,7 +818,7 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
 
 
 /* Discover · Build · Grow feature illustrations */
-.xnet-feature-heading h2 .emphasized { color:var(--xnet-violet); font-style:italic; }
+.xnet-feature-heading h2 .emphasized { color:var(--xnet-violet); font-style:normal; }
 .xnet-feature-card { display:flex; flex-direction:column; gap:0; }
 .feature-illustration {
   min-height:126px;
