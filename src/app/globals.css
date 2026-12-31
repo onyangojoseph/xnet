@@ -631,7 +631,7 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
   min-height:690px;
   grid-template-columns:minmax(390px,.82fr) minmax(0,1.18fr);
   gap:clamp(18px,2.4vw,38px);
-  padding:76px 0 92px max(48px,calc((100vw - 1320px)/2));
+  padding:0 0 92px max(48px,calc((100vw - 1320px)/2));
   overflow:hidden;
   isolation:isolate;
 }
@@ -760,7 +760,7 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
 .xnet-benefit-card { display:flex; flex-direction:column; gap:20px; min-height:0; padding:14px 14px 24px; overflow:hidden; }
 .xnet-benefit-image { display:block; width:100%; aspect-ratio:2.05; height:auto; object-fit:cover; border-radius:11px; }
 .xnet-benefit-copy { padding:0 10px; }
-.xnet-benefit-copy h2 { margin:0; }
+.xnet-benefit-copy h2 { margin:0; font-weight:800; }
 .xnet-benefit-copy p { margin:9px 0 0; }
 @media(max-width:720px) {
   .xnet-benefit-card { gap:15px; padding:12px 12px 20px; }
