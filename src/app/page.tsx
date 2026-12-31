@@ -23,9 +23,27 @@ const journey = [
 ];
 
 const communityExamples = [
-  { name: "The Creative Practice", category: "ART · DESIGN · MAKING", tone: "lavender", symbol: "✳", note: "A space for ideas to take shape." },
-  { name: "Future, Together", category: "TECHNOLOGY · INNOVATION", tone: "mint", symbol: "⌘", note: "Explore what is possible next." },
-  { name: "The Culture Edit", category: "CULTURE · PERSPECTIVES", tone: "peach", symbol: "◒", note: "Different perspectives belong here." },
+  {
+    name: "Creative practice",
+    category: "ART · DESIGN · CREATIVITY",
+    tone: "lavender",
+    imageLabel: "Artists, designers and makers sharing ideas and creative work",
+    copy: "For artists, designers, makers and creative minds to share their work, exchange ideas, develop their skills and learn from one another.",
+  },
+  {
+    name: "Technology & innovation",
+    category: "TECHNOLOGY · SCIENCE · INNOVATION",
+    tone: "mint",
+    imageLabel: "People collaborating on technology, research and new ideas",
+    copy: "For developers, researchers, entrepreneurs and curious minds exploring new ideas, solving problems and shaping what comes next.",
+  },
+  {
+    name: "Culture & perspectives",
+    category: "CULTURE · MEDIA · SOCIETY",
+    tone: "peach",
+    imageLabel: "People sharing stories and perspectives across cultures",
+    copy: "For people to share stories, explore traditions, discuss ideas and discover perspectives that help us understand one another.",
+  },
 ];
 
 const faqs = [
@@ -114,19 +132,23 @@ export default function HomePage() {
       <section className="xnet-community-section" id="communities">
         <div className="xnet-section-heading">
           <div><div className="xnet-section-tag"><span>04</span> COMMUNITIES START WITH YOU</div><h2>What you know,<br /><em>what you do, what you love.</em></h2></div>
-          <p>Every expertise, skill and passion can bring people together. These illustrative concepts show the range of communities people could build on Xnet.</p>
+          <p>Every skill, interest and perspective has the potential to bring people together. Explore the many areas where people can share knowledge, exchange ideas and build communities on Xnet.</p>
         </div>
         <div className="xnet-community-grid">
           {communityExamples.map((item) => (
             <article className={`xnet-community-card ${item.tone}`} key={item.name}>
-              <div className="community-card-top"><span>COMMUNITY CONCEPT</span><span>{item.symbol}</span></div>
-              <div className="community-card-art"><div className="community-art-shape shape-a" /><div className="community-art-shape shape-b" /><div className="community-art-shape shape-c" /><b>{item.symbol}</b></div>
-              <div className="community-card-copy"><small>{item.category}</small><h3>{item.name}</h3><p>{item.note}</p></div>
-              <span className="community-card-corner">↗</span>
+              <div className="community-card-image" role="img" aria-label={item.imageLabel}>
+                <span className="community-image-placeholder" aria-hidden="true" />
+              </div>
+              <div className="community-card-copy">
+                <small>{item.category}</small>
+                <h3>{item.name}</h3>
+                <p>{item.copy}</p>
+              </div>
+              <span className="community-card-corner" aria-hidden="true">↗</span>
             </article>
           ))}
         </div>
-        <p className="xnet-illustration-note">Illustrative community concepts — examples of the kinds of spaces people can create.</p>
       </section>
 
       <section className="xnet-open-section">
