@@ -123,7 +123,7 @@ export default function HomePage() {
         <div className="xnet-journey-list">
           {journey.map((step, index) => (
             <article className="xnet-journey-step" key={step.number}>
-              <span className="journey-number">{step.number}</span><span className="journey-node">{index === 4 ? "✦" : "↗"}</span><div><h3>{step.title}</h3><p>{step.copy}</p></div><span className="journey-index">{index === 4 ? "CREATE MORE VALUE" : "THE NEXT STEP"}</span>
+              <span className="journey-number">{step.number}</span><div className="journey-step-copy"><h3>{step.title}</h3><p>{step.copy}</p></div><span className="journey-node" aria-hidden="true">{index === 4 ? "✦" : "↗"}</span>
             </article>
           ))}
         </div>
