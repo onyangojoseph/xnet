@@ -119,7 +119,7 @@ export default function HomePage() {
       </section>
 
       <section className="xnet-journey-section" id="journey">
-        <div className="xnet-journey-top"><div><div className="xnet-section-tag"><span>03</span> AT A GLANCE</div><h2>From what you know, do or love <em className="emphasized">to a global community.</em></h2></div><p>Discover communities that matter to you, build one or more around your expertise, and create opportunities to grow and offer more through optional premium experiences.</p></div>
+        <div className="xnet-journey-top"><div><div className="xnet-section-tag"><span>03</span> AT A GLANCE</div><h2>From what you know, do or love <em className="emphasized">to a global community.</em></h2></div><p>Discover communities that matter to you, build one or more around your expertise, and create opportunities to grow through optional premium experiences.</p></div>
         <div className="xnet-journey-list">
           {journey.map((step, index) => (
             <article className="xnet-journey-step" key={step.number}>
