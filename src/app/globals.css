@@ -935,3 +935,28 @@ body { background:var(--xnet-paper); color:var(--xnet-ink); font-family:Inter,"A
   .community-card-copy h3 { font-size:1.3rem; }
   .community-card-copy p { max-width:unset; font-size:.78rem; }
 }
+
+
+/* At-a-glance rows: preserve the original row rhythm with the icon at the end */
+.xnet-journey-step {
+  min-height:112px;
+  grid-template-columns:65px minmax(0,1fr) 48px;
+  gap:18px;
+}
+.journey-step-copy { min-width:0; }
+.journey-node {
+  width:36px;
+  height:36px;
+  justify-self:end;
+}
+@media(max-width:720px) {
+  .xnet-journey-step {
+    min-height:104px;
+    grid-template-columns:35px minmax(0,1fr) 34px;
+    gap:10px;
+  }
+  .journey-node {
+    width:32px;
+    height:32px;
+  }
+}
