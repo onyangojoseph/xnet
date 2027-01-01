@@ -131,7 +131,7 @@ export default function HomePage() {
 
       <section className="xnet-community-section" id="communities">
         <div className="xnet-section-heading">
-          <div><div className="xnet-section-tag"><span>04</span> COMMUNITIES START WITH YOU</div><h2>What you know,<br /><em>what you do, what you love.</em></h2></div>
+          <div><div className="xnet-section-tag"><span>04</span> XNET COMMUNITIES START WITH YOU</div><h2>What you know,<br /><em>what you do, what you love.</em></h2></div>
           <p>Every skill, interest and perspective has the potential to bring people together. Explore the many areas where people can share knowledge, exchange ideas and build communities on Xnet.</p>
         </div>
         <div className="xnet-community-grid">
